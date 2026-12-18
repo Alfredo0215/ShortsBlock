@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ShortsBlock</string>
+    <string name="descripcion_servicio">Lee la pantalla de YouTube solo para detectar cuándo se abre el reproductor de Shorts. No guarda ni envía nada.</string>
+
+    <!-- Pantalla principal (Fase 4) -->
+    <string name="estado_activo">● Protección ACTIVA</string>
+    <string name="estado_inactivo">● Protección INACTIVA</string>
+    <string name="estado_activo_detalle">El servicio está encendido</string>
+    <string name="estado_inactivo_detalle">El servicio está apagado. Actívalo en Ajustes</string>
+    <string name="tarjeta_shorts_titulo">YouTube Shorts</string>
+    <string name="tarjeta_shorts_bloqueando">Bloqueando</string>
+    <string name="tarjeta_shorts_sin_proteccion">Sin protección</string>
+    <string name="boton_ajustes">Abrir ajustes de accesibilidad</string>
+
+    <!-- Pausa con fricción (Fase 5) -->
+    <string name="boton_pausar">Pausar %1$d min</string>
+    <string name="boton_cancelar">Cancelar</string>
+    <string name="boton_reanudar">Reanudar ahora</string>
+    <string name="tarjeta_shorts_pausando">Pausando en %1$d s…</string>
+    <string name="tarjeta_shorts_en_pausa">En pausa hasta %1$s</string>
+</resources>
